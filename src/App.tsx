@@ -2,14 +2,17 @@ import { useCallback, useEffect, useState } from "react";
 import Nav from "./components/Nav";
 import Hero from "./components/Hero";
 import TrustStrip from "./components/TrustStrip";
+import TreatmentFinder from "./components/TreatmentFinder";
 import About from "./components/About";
 import Services from "./components/Services";
 import SmileDesign from "./components/SmileDesign";
 import Doctors from "./components/Doctors";
 import Technology from "./components/Technology";
+import SmileAnalysis from "./components/SmileAnalysis";
 import Gallery from "./components/Gallery";
 import Testimonials from "./components/Testimonials";
 import Experience from "./components/Experience";
+import Journey from "./components/Journey";
 import Booking from "./components/Booking";
 import Footer from "./components/Footer";
 import { IconArrow } from "./components/icons";
@@ -56,14 +59,17 @@ export default function App() {
       <main id="main">
         <Hero />
         <TrustStrip />
+        <TreatmentFinder onBook={book} />
         <About />
         <Services onBook={book} />
         <SmileDesign onBook={book} />
         <Doctors onBook={book} />
         <Technology />
+        <SmileAnalysis onBook={book} />
         <Gallery onBook={book} />
         <Testimonials />
         <Experience />
+        <Journey />
         <Booking preselected={preselected} />
       </main>
 

@@ -269,6 +269,64 @@ export function IconClose({ className }: IconProps) {
   );
 }
 
+export function IconToothPain({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <path d="M12 4.4c-1.7-1-4.2-1.4-5.8.1-1.7 1.5-1.8 4.1-1 6.1.8 2 1.2 4 1.6 6.1.2 1.2.4 3.4 1.8 3.4 1.6 0 1.4-2.6 1.9-4.4.3-1.1.6-2 1.4-2" />
+      <path d="M12 4.4c1.7-1 4.2-1.4 5.8.1 1.7 1.5 1.8 4.1 1 6.1-.5 1.2-.8 2.4-1.1 3.6" />
+      <path d="M14.5 13.5l-2.2 3h2.6l-2.2 3" />
+    </svg>
+  );
+}
+
+export function IconSparkleTooth({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <path d="M10.3 5.8C8.8 4.9 6.6 4.6 5.2 5.8 3.7 7.1 3.6 9.3 4.4 11c.7 1.7 1.1 3.4 1.4 5.2.2 1 .4 2.9 1.5 2.9 1.3 0 1.2-2.2 1.6-3.7.2-1 .6-1.7 1.3-1.7s1.1.7 1.3 1.7c.4 1.5.3 3.7 1.6 3.7 1.1 0 1.3-1.9 1.5-2.9.3-1.8.7-3.5 1.4-5.2.2-.4.3-.9.4-1.3" />
+      <path d="M18 2.5v4.4M15.8 4.7h4.4M20.6 9.8v2.8M19.2 11.2H22" />
+    </svg>
+  );
+}
+
+export function IconBrush({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <path d="M14.5 3.5l6 6-3.2 3.2a2.3 2.3 0 0 1-3.3 0l-2.7-2.7a2.3 2.3 0 0 1 0-3.3L14.5 3.5Z" />
+      <path d="M11.3 9.5L4.6 16.2a2.4 2.4 0 0 0 0 3.4l-.2-.2a2.4 2.4 0 0 0 3.4 0l6.7-6.7" />
+      <path d="M16 6l2 2M13.8 8.2l2 2" />
+    </svg>
+  );
+}
+
+export function IconFamily({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <path d="M9.2 5.6C8 4.9 6.4 4.7 5.3 5.7 4.1 6.8 4 8.6 4.6 10c.5 1.3.8 2.7 1 4.1.2.8.3 2.3 1.2 2.3 1 0 .9-1.7 1.2-2.9.2-.8.5-1.4 1-1.4s.8.6 1 1.4c.3 1.2.2 2.9 1.2 2.9.9 0 1-1.5 1.2-2.3.2-1.4.5-2.8 1-4.1.6-1.4.5-3.2-.7-4.3-1-1-2.6-.8-3.5-.1Z" />
+      <path d="M16.9 8.1c-.9-.5-2-.6-2.8.1-.9.8-.9 2-.5 3 .3.9.5 1.9.7 2.9.1.6.2 1.6.8 1.6.7 0 .6-1.2.8-2 .2-.6.4-1 .8-1s.6.4.8 1c.2.8.1 2 .8 2 .6 0 .7-1 .8-1.6.2-1 .4-2 .7-2.9.4-1 .4-2.2-.5-3-.8-.7-1.9-.6-2.6-.1Z" />
+      <path d="M4 20.5c1.5-1.2 3.4-1.2 4.9 0M14.5 20.5c1.2-1 2.7-1 3.9 0" />
+    </svg>
+  );
+}
+
+export function IconUpload({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <path d="M12 15V4M7.5 8.5L12 4l4.5 4.5" />
+      <path d="M4.5 15v3A2.5 2.5 0 0 0 7 20.5h10a2.5 2.5 0 0 0 2.5-2.5v-3" />
+    </svg>
+  );
+}
+
+export function IconRoute({ className }: IconProps) {
+  return (
+    <svg viewBox="0 0 24 24" className={className} aria-hidden="true" {...stroke}>
+      <circle cx="6" cy="5.5" r="2.2" />
+      <circle cx="18" cy="18.5" r="2.2" />
+      <path d="M8.2 5.5H15a3 3 0 0 1 0 6H9a3 3 0 0 0 0 6h6.8" strokeDasharray="3 3" />
+    </svg>
+  );
+}
+
 export const SERVICE_ICONS = {
   whitening: IconWhitening,
   implant: IconImplant,
@@ -276,4 +334,14 @@ export const SERVICE_ICONS = {
   rootcanal: IconRootCanal,
   cleaning: IconCleaning,
   veneer: IconVeneer,
+};
+
+export const FINDER_ICONS = {
+  pain: IconToothPain,
+  sparkle: IconSparkleTooth,
+  implant: IconImplant,
+  whitening: IconWhitening,
+  cleaning: IconBrush,
+  family: IconFamily,
+  braces: IconBraces,
 };

@@ -1,5 +1,5 @@
 export const IMAGES = {
-  hero: "https://image.qwenlm.ai/generated-images/dc08d9cd-1f94-4f85-8ac1-094ae94a1c7e/_result.png",
+  hero: "https://image.qwenlm.ai/generated-images/e385f8a6-9d10-48dc-bea9-451d34641886/_result.png",
   clinic:
     "https://image.qwenlm.ai/generated-images/cc0e92f9-0c71-4d8a-bade-9dcc28ae4083/_result.png",
   drRaza:
@@ -288,4 +288,119 @@ export const ABOUT_POINTS = [
   { title: "Modern technology", desc: "Digital tools for safer, gentler dentistry." },
   { title: "Specialist expertise", desc: "Board-qualified doctors across disciplines." },
   { title: "Respectful pacing", desc: "Scheduled around school and work life." },
+];
+
+export type FinderOption = {
+  id: string;
+  label: string;
+  icon: "pain" | "sparkle" | "implant" | "whitening" | "cleaning" | "family" | "braces";
+  service: string;
+  doctor: string;
+  duration: string;
+  note: string;
+};
+
+export const FINDER_OPTIONS: FinderOption[] = [
+  {
+    id: "pain",
+    label: "Tooth Pain",
+    icon: "pain",
+    service: "Root Canal Therapy",
+    doctor: "Dr. Javeria Sohail",
+    duration: "45–60 min",
+    note: "Gentle, pain-managed care to find and treat the cause — most patients feel relief in a single visit.",
+  },
+  {
+    id: "makeover",
+    label: "Smile Makeover",
+    icon: "sparkle",
+    service: "Porcelain Veneers",
+    doctor: "Dr. Madiha Chishti",
+    duration: "2–3 visits",
+    note: "Digital smile design previews your new smile before any treatment begins.",
+  },
+  {
+    id: "implants",
+    label: "Dental Implants",
+    icon: "implant",
+    service: "Dental Implants",
+    doctor: "Dr. Raza Ansari",
+    duration: "Planned digitally",
+    note: "Permanent, natural-feeling replacement — planned to the millimetre by our surgeon.",
+  },
+  {
+    id: "whitening",
+    label: "Teeth Whitening",
+    icon: "whitening",
+    service: "Teeth Whitening",
+    doctor: "Dr. Javeria Sohail",
+    duration: "One visit",
+    note: "Up to 8 shades brighter with professional in-office whitening. Fast, safe, long-lasting.",
+  },
+  {
+    id: "cleaning",
+    label: "Cleaning",
+    icon: "cleaning",
+    service: "Professional Cleaning",
+    doctor: "Dr. Javeria Sohail",
+    duration: "30–40 min",
+    note: "Recommended every 6 months — fresh, polished and fully assessed.",
+  },
+  {
+    id: "family",
+    label: "Family Dentistry",
+    icon: "family",
+    service: "General Consultation",
+    doctor: "Dr. Javeria Sohail",
+    duration: "Flexible",
+    note: "Calm, unhurried visits for every age — paced around school and work schedules.",
+  },
+  {
+    id: "ortho",
+    label: "Orthodontics",
+    icon: "braces",
+    service: "Braces & Orthodontics",
+    doctor: "Dr. Madiha Chishti",
+    duration: "Personal plan",
+    note: "Fixed braces or clear aligners, monitored closely at every milestone.",
+  },
+];
+
+export type JourneyStep = {
+  num: string;
+  title: string;
+  when: string;
+  desc: string;
+  deliverables: string[];
+};
+
+export const JOURNEY_STEPS: JourneyStep[] = [
+  {
+    num: "01",
+    title: "Consultation & Digital Records",
+    when: "Day 0",
+    desc: "A relaxed consultation plus 3D imaging and before-photos — everything about your smile, captured once and stored digitally.",
+    deliverables: ["3D imaging records", "Smile photography", "Digital dental chart"],
+  },
+  {
+    num: "02",
+    title: "Your Digital Treatment Plan",
+    when: "Week 1",
+    desc: "Your specialist maps every step and walks you through options, timelines and costs — before anything begins.",
+    deliverables: ["Written treatment plan", "Transparent cost breakdown", "Digital smile preview"],
+  },
+  {
+    num: "03",
+    title: "Guided Treatment",
+    when: "Weeks 2–6",
+    desc: "Comfort-first treatment with progress photos at every milestone, so you can watch the change happen.",
+    deliverables: ["Milestone photos", "Comfort checkpoints", "Direct WhatsApp updates"],
+  },
+  {
+    num: "04",
+    title: "Aftercare & Smile Care",
+    when: "Ongoing",
+    desc: "Recall reminders and hygiene reviews keep your result lasting — we stay with you long after the final polish.",
+    deliverables: ["Recall reminders", "Hygiene review schedule", "Long-term care guide"],
+  },
 ];
