@@ -213,7 +213,7 @@ export default function Hero() {
             <figure className="relative aspect-[4/5] overflow-hidden rounded-t-full rounded-b-[26px] shadow-[0_40px_80px_-40px_rgba(8,59,92,0.45)]">
               <img
                 src={IMAGES.hero}
-                alt="A DentalArtCare dentist consulting with a smiling patient in a bright, modern treatment suite"
+                alt="A DentalArtCare oral surgeon in a white medical coat standing confidently in the clinic's bright treatment suite"
                 className="kenburns h-full w-full object-cover"
               />
               <div
