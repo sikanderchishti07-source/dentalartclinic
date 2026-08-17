@@ -1,5 +1,5 @@
 export const IMAGES = {
-  hero: "https://image.qwenlm.ai/generated-images/b530a94d-7a76-4c94-a130-53135c04fc1b/_result.png",
+  hero: "https://image.qwenlm.ai/generated-images/ff521413-d5ea-4c6e-ae4c-1980cee00211/_result.png",
   clinic:
     "https://image.qwenlm.ai/generated-images/cc0e92f9-0c71-4d8a-bade-9dcc28ae4083/_result.png",
   drRaza:
